@@ -5,7 +5,7 @@ const PROJECTS = [
     name: "Attires - Customer Portal",
     description: "Multi-vendor customer storefront with Razorpay checkout & MCP server",
     image: "/customer-front.png",
-    liveUrl: "https://attires-frontend-customers.vercel.app/",
+    liveUrl: "https://www.attires.me/",
     topicPrompt: "Tell me about the Attire customer storefront and multi-vendor platform.",
   },
   {
