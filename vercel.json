@@ -3,6 +3,11 @@
   "framework": "vite",
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
-  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+  "rewrites": [
+    {
+      "source": "/((?!robots\\.txt$|llms\\.txt$|sitemap\\.xml$|assets/|.*\\.).*)",
+      "destination": "/index.html"
+    }
+  ]
 }
 

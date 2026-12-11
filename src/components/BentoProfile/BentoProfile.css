@@ -255,7 +255,7 @@
 }
 
 .project-title {
-  color:#ae2d2d;
+  color: #f4f4f5;
   font-size: 0.88rem;
   font-weight: 600;
   line-height: 1.3;
@@ -268,7 +268,7 @@
 }
 
 .project-desc {
-  color: #a1a1aa;
+  color: #c4c4c8;
   font-size: 0.74rem;
   line-height: 1.4;
   margin: 0;
@@ -281,7 +281,7 @@
 .project-live-btn {
   align-self: flex-start;
   margin-top: 4px;
-  color: #d97706;
+  color: #f59e0b;
   font-size: 0.72rem;
   font-weight: 500;
   text-decoration: none;

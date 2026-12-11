@@ -4,28 +4,29 @@ const PROJECTS = [
   {
     name: "Attires - Customer Portal",
     description: "Multi-vendor customer storefront with Razorpay checkout & MCP server",
-    image: "/customer-front.png",
+    image: "/customer-front.webp",
     liveUrl: "https://www.attires.me/",
     topicPrompt: "Tell me about the Attire customer storefront and multi-vendor platform.",
   },
   {
     name: "Attires - Operations Platform",
     description: "Operations & admin portal with Google OAuth & order dispatch",
-    image: "/ops.png",
+    image: "/ops.webp",
     liveUrl: "https://attires-operational-plafrom.vercel.app/login",
     topicPrompt: "Tell me about the Attire operations and worker management system.",
   },
   {
     name: "Airbnb (Wanderlust) - Backend",
     description: "MVC architecture with MongoDB, Passport.js, Mapbox & Cloudinary",
-    image: "/airbnb.png",
+    image: "/airbnb.webp",
+    isLcp: true,
     liveUrl: "https://airbnb-backend-v1gx.onrender.com/listings",
     topicPrompt: "Tell me about the Airbnb full-stack clone project.",
   },
   {
     name: "AI Portfolio",
     description: "RAG system powered by Qdrant vector database & Groq LLMs",
-    image: "/ai-portfolio.png",
+    image: "/ai-portfolio.webp",
     liveUrl: "https://ai-protfolio-eta.vercel.app/",
     topicPrompt: "Tell me about your GenAI RAG pipeline project.",
   },
@@ -38,7 +39,7 @@ export default function BentoProfile({ onSelectTopic }) {
       <div className='bento-card bento-hero'> 
         <div className='bento-photo-box' title='Keshav Nagar'>
           <img
-            src='/image.png'
+            src='/image.webp'
             alt='Keshav Nagar'
             className='bento-photo-img'
             onError={(e) => {
@@ -93,7 +94,8 @@ export default function BentoProfile({ onSelectTopic }) {
                   src={project.image}
                   alt={`${project.name} live preview`}
                   className='project-thumb-img'
-                  loading='lazy'
+                  loading={project.isLcp ? undefined : "lazy"}
+                  fetchPriority={project.isLcp ? "high" : undefined}
                   onError={(e) => {
                     e.currentTarget.style.display = "none";
                   }}

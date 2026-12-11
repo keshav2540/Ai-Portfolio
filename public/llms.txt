@@ -1,0 +1,24 @@
+# Keshav Nagar
+
+> B.Tech CS student at RTU Kota seeking a full-stack or GenAI internship, building production web apps and RAG-powered AI systems.
+
+## Projects
+
+- [Wanderlust](https://airbnb-backend-v1gx.onrender.com/listings): Full-stack Airbnb clone using MVC architecture with MongoDB, Passport.js, Mapbox, and Cloudinary.
+- [Attires Customer Portal](https://www.attires.me/): Multi-vendor customer storefront with Razorpay checkout and an MCP server.
+- [Attires Operations Platform](https://attires-operational-plafrom.vercel.app/login): Operations and admin portal with Google OAuth and order dispatch.
+- [AI Portfolio](https://ai-protfolio-eta.vercel.app/): Interactive resume chatbot and JD role-fit matcher powered by Qdrant RAG and Groq LLMs.
+
+## Skills
+
+- Web & Backend: React, Node.js, Express, FastAPI, MongoDB, SQL
+- Languages: Python, JavaScript, C++, Java
+- AI & GenAI: RAG, Qdrant, Groq (Llama), MCP Servers
+- Auth, Payments & Cloud: OAuth, JWT, Razorpay, Mapbox, Cloudinary, Git, Postman, Vercel, Render
+
+## Contact
+
+- Email: Kn254085@gmail.com
+- GitHub: https://github.com/keshav2540
+- LinkedIn: https://www.linkedin.com/in/keshav-nagar-76a0b8328
+- Location: Kota, Rajasthan
