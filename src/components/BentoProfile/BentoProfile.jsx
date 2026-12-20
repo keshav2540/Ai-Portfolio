@@ -42,7 +42,7 @@ const PROJECTS = [
     name: "Text-to-SQL Chat Engine",
     description: "Natural language to SQL with a clarification engine, Neon PostgreSQL, Pydantic validation & multi-LLM support",
     image: "text-to-sql-queryai.webp",
-    liveUrl: "https://frontend-mu-self-bjmw2pjtww.vercel.app/",
+    liveUrl: "https://frontend-keshva.vercel.app/",
     topicPrompt: "Tell me about your Text-to-SQL chat engine with the clarification feature.",
   },
 ];
