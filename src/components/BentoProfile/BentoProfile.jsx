@@ -34,14 +34,14 @@ const PROJECTS = [
    {
     name: "AI Code Review - Multi-Agent System",
     description: "Multi-agent GitHub PR & full-repo reviewer with specialist agents (security, bugs, performance, style, tests) on FastAPI & Groq",
-    image: "/code-review.webp",
+    image: "/review-code-studio.webp",
     liveUrl: "https://ai-code-review-multi-agent-system.vercel.app/",
     topicPrompt: "Tell me about your AI multi-agent code review system.",
   },
   {
     name: "Text-to-SQL Chat Engine",
     description: "Natural language to SQL with a clarification engine, Neon PostgreSQL, Pydantic validation & multi-LLM support",
-    image: "/text-to-sql.webp",
+    image: "text-to-sql-queryai.webp",
     liveUrl: "https://frontend-mu-self-bjmw2pjtww.vercel.app/",
     topicPrompt: "Tell me about your Text-to-SQL chat engine with the clarification feature.",
   },
